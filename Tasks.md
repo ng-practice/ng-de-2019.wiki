@@ -43,3 +43,4 @@
   <!-- app.component.html -->
   <nde-todo-checker></nde-todo-cheker>
   ```
+- Finally, have a look at your browser. Your component should be displayed.
