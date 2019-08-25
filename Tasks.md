@@ -64,3 +64,35 @@
 <!-- Event binding -->
 <input (change)="...">
 ```
+
+## Dataflow
+
+- Open `todo-checker.component.ts`
+- Make the property `todo` to be an `@Input`
+- Define an `@Output` called `toggle` and initialize it with an `EventEmitter`
+- Make `toggle` emit whenever the `change`-Event of the checkbox is fired
+- Open `app.component.ts`
+- Make the `AppCompoenent` pass a todo-Object (with `text` and `isDone`) to the `<nde-todo-checker>` using the property-binding
+- Handle the `toggle`-Event of `nde-todo-checker` by showing an `alert`-Window displaying the respective `todo` whenever the event is fired
+
+### Hints
+
+```typescript
+// Imports
+import { Input, Output } from '@angular/core';
+ 
+// Input-Binding
+@Input todo;
+
+// Output-Binding
+@Output toggle = new EventEmitter();
+this.toggle.emit(/* ... */);
+```
+
+```html
+<!-- Property binding -->
+<nde-todo-checker [todo]="...">
+
+<!-- Event binding -->
+<nde-todo-checker (toggle)="notify($event)" >
+```
