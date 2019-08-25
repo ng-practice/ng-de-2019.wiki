@@ -20,3 +20,26 @@
 - Add a second property to `app.component.ts`
 - You can name your component what ever you like (e.g. name, age, street, location, hobby, ...)
 - Bind your property in the template `app.component.html` using double curly braces
+
+## Create your 1st component
+
+- Open your terminal
+- Execute `ng generate component todo-checker`
+- ☝️ Recognize that the `app.module.ts` was updated too and that the `TodoCheckerComponent` has been registered.
+- Open `src/app/todo/todo-checker.component.html` and paste the following template
+  ```html
+  <!-- todo-checker.component.html -->
+  <div class="todo">
+    <label class="todo__label">
+      {{ 'TODO: Bind the value of the todo's text' }}
+      <input type="checkbox" />
+      <span class="todo__checkmark"></span>
+    </label>
+  </div>
+  ```
+- Open `app.component.html`
+- Replace the existing template with your component
+  ```html
+  <!-- app.component.html -->
+  <nde-todo-checker></nde-todo-cheker>
+  ```
