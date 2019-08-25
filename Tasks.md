@@ -44,3 +44,23 @@
   <nde-todo-checker></nde-todo-cheker>
   ```
 - Finally, have a look at your browser. Your component should be displayed.
+
+## Simple bindings
+
+- Open `todo-checker.component.ts`
+- Add a property `todo` having defining a `title` and a flag `isDone`.
+- Bind the `todo` to the HTML template.
+- Create an event binding for the checkbox listening for the `change`-Event.
+- Every time the change event is fired the method `emitToggle` should be executed.
+- Implement the method `emitToggle` that shows an `alert`-message for the moment.
+
+```html
+<!-- Binding with curly braces -->
+{{ todo.text }}
+
+<!-- Property binding -->
+<input [checked]="...">
+
+<!-- Event binding -->
+<input (change)="...">
+```
