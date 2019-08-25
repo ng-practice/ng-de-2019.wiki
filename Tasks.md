@@ -54,6 +54,8 @@
 - Every time the change event is fired the method `emitToggle` should be executed.
 - Implement the method `emitToggle` that shows an `alert`-message for the moment.
 
+### Hints
+
 ```html
 <!-- Binding with curly braces -->
 {{ todo.text }}
