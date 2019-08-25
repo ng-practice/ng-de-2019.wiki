@@ -14,3 +14,9 @@
 - Change the content from _Welcome_ to whatever you like (e.g. Hello ng-de 2019! 😉)
 
 > 🕵️‍♂️ Plesae note that the application automatically recompiles and refreshes automatically.
+
+## Enhance AppComponent
+
+- Add a second property to `app.component.ts`
+- You can name your component what ever you like (e.g. name, age, street, location, hobby, ...)
+- Bind your property in the template `app.component.html` using double curly braces
