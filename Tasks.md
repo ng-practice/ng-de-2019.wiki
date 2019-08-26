@@ -120,4 +120,38 @@ private checkOrUncheckTodo(todoForUpdate) {
 
 ## Create your 1st form
 
+## Extract a feature module
+
+- Generate a new `TodosModule`
+- Generate a `TodosComponent` that is the root component of Todos feature
+- move all existing components used by the todos feature into the newly created `/todos` folder
+- move component declarations of those components from `AppModule` into `TodosModule`
+- move todo markup from `app.component.html` into `todos.component.html`
+- export `TodosComponent` from `TodosModule`
+- import `TodosModule` in `AppModule`
+- use the new `TodosComponent` in `app.component.html`
+
+### Hints
+
+`ng generate module todos`
+
+`ng generate component todos`
+
+```typescript
+@NgModule({
+  declarations: [
+    TodosComponent,
+    // ...
+  ],
+  exports: [TodosComponent]
+})
+export class TodosModule {}
+```
+
+```html
+<!-- app.component.html -->
+<nde-todos></nde-todos>
+```
+
 ## Create your 1st service
+
