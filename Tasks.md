@@ -109,7 +109,7 @@ this.toggle.emit(/* ... */);
 
 ```typescript
 private checkOrUncheckTodo(todoForUpdate) {
-  this.todos = this.todos.map(todo => todo.id === todoForUpdate.id 
+  this.todos = this.todos.map(todo => todo.text === todoForUpdate.text
     ? { ...todo, isDone: !todo.isDone }
     : todo
   );
