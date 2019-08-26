@@ -98,3 +98,26 @@ this.toggle.emit(/* ... */);
 <!-- Event binding -->
 <nde-todo-checker (toggle)="notify($event)" >
 ```
+
+## Multiply your components
+
+### Hints
+
+```html
+<nde-todo-checker *ngFor="let todo of todos"><nde-todo-checker>
+```
+
+```typescript
+private checkOrUncheckTodo(todoForUpdate) {
+  this.todos = this.todos.map(todo => todo.id === todoForUpdate.id 
+    ? { ...todo, isDone: !todo.isDone }
+    : todo
+  );
+}
+```
+
+## Secure your coding with types
+
+## Create your 1st form
+
+## Create your 1st service
