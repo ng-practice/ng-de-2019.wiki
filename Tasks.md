@@ -48,7 +48,7 @@
 ## Simple bindings
 
 - Open `todo-checker.component.ts`
-- Add a property `todo` having defining a `title` and a flag `isDone`.
+- Add a property `todo`, which is an object defining a string `text` and a boolean flag `isDone`.
 - Bind the `todo` to the HTML template.
 - Create an event binding for the checkbox listening for the `change`-Event.
 - Every time the change event is fired the method `emitToggle` should be executed.
