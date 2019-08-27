@@ -9,7 +9,7 @@
 
 ### Make your first change
 
-- Open your favourite editor and open `src/index.html` of your application
+- Open your favourite editor and open `src/app/app.component.html` of your application
 - Find the `span` element having the content _Welcome_
 - Change the content from _Welcome_ to whatever you like (e.g. Hello ng-de 2019! 😉)
 
