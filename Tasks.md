@@ -104,7 +104,7 @@ this.toggle.emit(/* ... */);
 - open `app.component.ts`.
 - replace the single `todo` with a collection of at least 2 `todos`.
 - bind `todos` to the template using `*ngFor`.
-- adjust the event binding `toggle` calling the method `chekOrUncheckTodo` (see hints) updating the respective todo.
+- adjust the event binding `toggle` calling the method `checkOrUncheckTodo` (see hints) updating the respective todo.
 
 ### Hints
 
