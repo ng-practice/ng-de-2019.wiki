@@ -154,7 +154,7 @@ checkOrUncheckTodo(todoForUpdate) {
 - Generate a new component by running `ng g c todo-quick-add`
 - Open `src/app/todo/todo-quick-add.component.html` and paste the following template
   ```html
-  <!-- todo-checker.component.html -->
+  <!-- todo-quick-add.component.html -->
   <input
     <!-- DEFINE THE TEMPLATE REFERENCE -->
     type="text"
