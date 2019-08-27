@@ -150,6 +150,33 @@ checkOrUncheckTodo(todoForUpdate) {
 
 ## Create your 1st form
 
+- Open your terminal
+- Generate a new component by running `ng g c todo-quick-add`
+- Open `src/app/todo/todo-quick-add.component.html` and paste the following template
+  ```html
+  <!-- todo-checker.component.html -->
+  <input
+    <!-- DEFINE THE TEMPLATE REFERENCE -->
+    type="text"
+    class="todo__input"
+    placeholder="What needs to be done?"
+    (keydown.enter)="emitCreate(<!-- PASS THE TEMPLATE REFERENCE TO YOUR COMPONENT -->)"
+  />
+
+  <button 
+    (click)="emitCreate(<!-- PASS THE TEMPLATE REFERENCE TO YOUR COMPONENT -->)"
+     class="todo__button--primary">
+    Add
+  </button>
+  ```
+- Implement the method `emitCreate(input: HTMLInputElement)`
+- Make `emitCreate` emit the event `create` _(You need to define an @Output for that)_
+- The event `create` should transport the `text` coming from the input-Field.
+- Furthermore the property `isDone` should initially be set to `false`.
+- Open `app.component.html`
+- Handle the `create`-Event and add the provided `Todo` to the existing colleciton `todos`
+- Every time you enter a new todo the list of `<nde-todo-checker>` should automatically grow.
+
 ## Extract a feature module
 
 - Generate a new `TodosModule`
