@@ -131,6 +131,23 @@ checkOrUncheckTodo(todoForUpdate) {
 
 ## Secure your coding with types
 
+- Generate an interface executing `ng generate interface `models/todo` (It creates a directory model and places a file named `todo.ts` in it)
+  - define 2 properties: `text: string; isDone: boolean;`
+- Look up every place you are using `todo` (you can use the project wide search hitting <kbd>CTRL | CMD</kbd>+<kbd>SHIFT</kbd>+<kbd>F</kbd>)
+- Annotate each `todo`-property with your created type `Todo`
+
+### Hints
+
+```ts
+@Input() todo: Todo;
+@Output() toggle = new EventEmitter<Todo>();
+```
+
+### Bonus
+
+- Install the extension [Angular Language Service](https://marketplace.visualstudio.com/items?itemName=Angular.ng-template) to have Auto-Completion in your templates.
+
+
 ## Create your 1st form
 
 ## Extract a feature module
