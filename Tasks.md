@@ -101,14 +101,27 @@ this.toggle.emit(/* ... */);
 
 ## Multiply your components
 
+- open `app.component.ts`.
+- replace the single `todo` with a collection of at least 2 `todos`.
+- bind `todos` to the template using `*ngFor`.
+- adjust the event binding `toggle` calling the method `chekOrUncheckTodo` (see hints) updating the respective todo.
+
 ### Hints
 
 ```html
-<nde-todo-checker *ngFor="let todo of todos"><nde-todo-checker>
+<nde-todo-checker
+  [todo]="todo"
+  (toggle)="checkOrUncheckTodo"
+  *ngFor="let todo of todos"
+><nde-todo-checker>
 ```
 
 ```typescript
-private checkOrUncheckTodo(todoForUpdate) {
+todos = [/* ... */]
+
+// ...
+
+checkOrUncheckTodo(todoForUpdate) {
   this.todos = this.todos.map(todo => todo.text === todoForUpdate.text
     ? { ...todo, isDone: !todo.isDone }
     : todo
