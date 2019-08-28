@@ -365,7 +365,22 @@ const routes: Routes = [
 * Configure route `{ path: 'todos/:query', component: TodosComponent }` in `TodosRoutingModule` 
 * Change AppRoutingModule routes to `[{ path: '', pathMatch: 'full', redirectTo: 'todos/all' }]`
 * Create a todos navigation component called `todos-link-navigation` as part of `TodosModule` (see hints for html content).
-* 
+* Add the `<todos-link-navigation></todos-link-navigation>` to `todos.component.html`
+* Extend the `query()` method of `todos.service.ts` to accept an optional string parameter for filtering the results:
+```ts
+query(param?: string): Observable<Todo[]> {
+    return this.http.get<Todo[]>(`${todosUrl}?query=${param ? param : 'all'}`);
+  }
+```
+* Use `ActivatedRoute#paramMap` to read out the dynamic `query` url-parameter:
+```ts    
+// todos.component.ts ngOnInit():
+this.route.paramMap
+ .pipe(
+   switchMap(paramMap => this.todosService.query(paramMap.get('query')))
+  )
+ .subscribe(todos => (this.todos = todos)
+```
 
 ### Hints
 
