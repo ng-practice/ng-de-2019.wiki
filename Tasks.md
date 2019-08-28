@@ -212,3 +212,10 @@ export class TodosModule {}
 
 ## Create your 1st service
 
+* Generate a `TodosService` in a `/shared` sub-folder of `/todos` (this is an Angular convention to show that this service will be used by multiple components). This service will handle all todo data operations.
+* Move the todo array from `TodosComponent` into your new service.
+* Create a getter for the array and use it in `TodosComponent`.
+
+### Hints
+
+`ng generate service todos/shared/todos`
