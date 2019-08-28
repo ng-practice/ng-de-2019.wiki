@@ -335,7 +335,7 @@ sink = new Subscription();
 
 sink.add(/* ... */);
 sink.unsubscribe();
-``
+```
 
 ## Set up Routing
 
