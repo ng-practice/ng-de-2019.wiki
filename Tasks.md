@@ -219,3 +219,22 @@ export class TodosModule {}
 ### Hints
 
 `ng generate service todos/shared/todos`
+
+## Set up Http
+
+## Load todos from API
+
+## Create, Update, Delete todos
+
+## Auto refresh todos
+
+## Clean up subscriptions
+
+## Set up Routing
+
+## Create Todo Navigation
+
+## Lazy Loading
+
+## Provide Wildcard Route
+
