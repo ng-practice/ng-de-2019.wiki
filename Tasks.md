@@ -405,5 +405,6 @@ this.route.paramMap
 
 ## Lazy Loading
 
-## Provide Wildcard Route
+Watch your trainers implement lazy loading :-)
+
 
