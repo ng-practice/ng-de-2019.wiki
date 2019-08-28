@@ -277,6 +277,12 @@ ngOnInit(): void {
 
 > 💡 **Please note**, after storing a todo you need to manually refresh the page to see the created todo in the list. We will take care about this UX-fail in the next step.
 
+### Hints
+
+```ts
+return this.http.post<Todo>('http://localhost:3000/todos', newTodo);
+```
+
 ### Bonus
 
 - When a todo is checked it should immediately persisted (using Put-Request)
