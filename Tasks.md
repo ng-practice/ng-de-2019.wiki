@@ -339,6 +339,26 @@ sink.unsubscribe();
 
 ## Set up Routing
 
+* Create an `AppRoutingModule` that
+  * imports `RouterModule`
+  * configure `RouterModule` (using `RouterModule.forRoot()`) to 
+    * map route `'todos'` to `TodosComponent`
+    * redirect to  `'todos'` when url path is empty 
+  * Re-exports `RouterModule`
+* Import `AppRoutingModule` in AppModule
+* use `router-outlet` to show todos in `app.component.html`
+
+> 💡 If your todos are shown 2 times, try removing the direct view child (`nde-todos`).
+
+### Hints
+
+```typescript
+const routes: Routes = [
+  { path: '', pathMatch: 'full', redirectTo: 'todos' },
+  { path: 'todos', component: TodosComponent }
+];
+```
+
 ## Create Todo Navigation
 
 ## Lazy Loading
