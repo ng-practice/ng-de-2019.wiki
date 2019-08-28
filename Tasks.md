@@ -222,7 +222,53 @@ export class TodosModule {}
 
 ## Set up Http
 
+- open `todos.module.ts`
+- register `HttpClientModule`
+
+### Hints
+
+```ts
+import { HttpClientModule } from '@angular/common/http';
+// ...
+
+@NgModule({
+ imports: [
+   CommonModule, 
+   HttpClientModule
+ ],
+ //...
+})
+export class TodosModule {}
+```
+
 ## Load todos from API
+
+- Open a 2nd terminal
+- Switch to the directory `server` und run `npm start`
+- Open `todos.service.ts`
+- Implement the method `query` that loads all todos from the API
+- Bind the loaded todos via subscribe
+- Checkout http://localhost:4200 if the todos from the API are displayed
+
+## Hints
+
+- Make sure to subscribe in the `todos.component.ts`
+- Make sure to call the service in `ngOnInit`
+
+
+```ts
+// todos.service.ts
+constructor(private http: HttpClient) {}
+
+query(): Observable<Todo[]> {
+  return this.http.get<Todo[]>('api.com/data');
+}
+
+// todos.component.ts
+ngOnInit(): void {
+  this.todosService.query().subscribe(todosFromApi => this.todos = todos);
+}
+```
 
 ## Create, Update, Delete todos
 
