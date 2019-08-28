@@ -303,7 +303,39 @@ return this.http.post<Todo>('http://localhost:3000/todos', newTodo);
 
 ## Auto refresh todos
 
+- Open `todos.component.ts`.
+- Use the operator `switchMap` loading all todos after a todo has been created successfully.
+- Check http://localhost:4200 to see that the list of todos updates automatically.
+
+### Hints
+
+```ts
+import { switchMap } from 'rxjs/operators';
+
+createTodo(newTodo: Todo) {
+   this.todosService
+     .create(newTodo)
+     .pipe(switchMap(() => this.todosService.query()))
+     .subscribe(todos => (this.todos = todos))
+}
+```
+
 ## Clean up subscriptions
+
+- Open `todos.component.ts`.
+- Add a new property `sink` 
+- Initialize `sink` with `new Subscription`
+- Go through the component code and add each `subscribe`-Block to your `sink`
+- Implement `OnDestroy`
+- Call `this.sink.unsubscribe()` in `ngOnDestroy` cleaning up all Subscriptions.
+
+```ts
+import { Subscription } from 'rxjs';
+sink = new Subscription();
+
+sink.add(/* ... */);
+sink.unsubscribe();
+``
 
 ## Set up Routing
 
