@@ -271,7 +271,29 @@ ngOnInit(): void {
 }
 ```
 
-## Create, Update, Delete todos
+## Persist new todos
+
+- Enhance `todos.service.ts` to store a todo in the database
+
+> 💡 **Please note**, after storing a todo you need to manually refresh the page to see the created todo in the list. We will take care about this UX-fail in the next step.
+
+### Bonus
+
+- When a todo is checked it should immediately persisted (using Put-Request)
+- When a todo is deleted it should immediately removed (using DELETE-Request)
+  - If you want to add a delete button to `<todo-checker>` you can use the following template
+    ```html
+    <div class="todo">
+      <label class="todo__label" [ngClass]="{ 'todo--is-done': todo.isDone }">
+        {{ todo.text }}
+        <input type="checkbox" [checked]="todo.isDone" (change)="emitToggle()" />
+        <span class="todo__checkmark"></span>
+      </label>
+      
+      <!-- ⭐️ NEW NEW NEW ⭐️ -->
+      <span class="todo__delete" (click)="emitRemove()"></span>
+    </div>
+    ```
 
 ## Auto refresh todos
 
