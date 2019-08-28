@@ -361,6 +361,9 @@ const routes: Routes = [
 
 ## Create Todo Navigation
 
+* Create a `TodosRoutingModule` like you did with `AppRoutingModule` and import it in `TodosModule`
+* Move route `{ path: 'todos', component: TodosComponent }` from `AppRoutingModule` into `TodosRoutingModule` 
+
 ## Lazy Loading
 
 ## Provide Wildcard Route
