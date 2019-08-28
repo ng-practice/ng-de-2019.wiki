@@ -1,3 +1,24 @@
+- [Meet Angular](#meet-angular)
+- [Enhance AppComponent](#enhance-appcomponent)
+- [Create your 1st component](#create-your-1st-component)
+- [Simple bindings](#simple-bindings)
+- [Dataflow](#dataflow)
+- [Multiply your components](#multiply-your-components)
+- [Secure your coding with types](#secure-your-coding-with-types)
+- [Create your 1st form](#create-your-1st-form)
+- [Extract a feature module](#extract-a-feature-module)
+- [Create your 1st service](#create-your-1st-service)
+- [Set up Http](#set-up-http)
+- [Load todos from API](#load-todos-from-api)
+- [Hints](#hints-7)
+- [Persist new todos](#persist-new-todos)
+- [Auto refresh todos](#auto-refresh-todos)
+- [Clean up subscriptions](#clean-up-subscriptions)
+- [Set up Routing](#set-up-routing)
+- [Create Todo Navigation](#create-todo-navigation)
+- [Lazy Loading](#lazy-loading)
+- [Provide Wildcard Route](#provide-wildcard-route)
+
 ## Meet Angular
 
 ### Start the app
@@ -368,3 +389,4 @@ const routes: Routes = [
 
 ## Provide Wildcard Route
 
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
