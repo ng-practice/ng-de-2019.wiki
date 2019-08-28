@@ -246,12 +246,13 @@ export class TodosModule {}
 - Open a 2nd terminal
 - Switch to the directory `server` und run `npm start`
 - Open `todos.service.ts`
-- Implement the method `query` that loads all todos from the API
+- Implement the method `query` that loads all todos from the API (_URL: http://localhost:3000/todos_)
 - Bind the loaded todos via subscribe
 - Checkout http://localhost:4200 if the todos from the API are displayed
 
 ## Hints
 
+- You can find a detailed documentation of the API in the [server's README](https://github.com/ng-practice/ng-de-2019/blob/master/server/README.md)
 - Make sure to subscribe in the `todos.component.ts`
 - Make sure to call the service in `ngOnInit`
 
@@ -261,7 +262,7 @@ export class TodosModule {}
 constructor(private http: HttpClient) {}
 
 query(): Observable<Todo[]> {
-  return this.http.get<Todo[]>('api.com/data');
+  return this.http.get<Todo[]>('http://localhost:3000/todos');
 }
 
 // todos.component.ts
