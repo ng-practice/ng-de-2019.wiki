@@ -31,7 +31,7 @@
   <!-- todo-checker.component.html -->
   <div class="todo">
     <label class="todo__label">
-      {{ 'TODO: Bind the value of the todo's text' }}
+      {{ "TODO: Bind the value of the todo's text" }}
       <input type="checkbox" />
       <span class="todo__checkmark"></span>
     </label>
