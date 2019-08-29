@@ -41,7 +41,7 @@
 - Replace the existing template with your component
   ```html
   <!-- app.component.html -->
-  <nde-todo-checker></nde-todo-cheker>
+  <nde-todo-checker></nde-todo-checker>
   ```
 - Finally, have a look at your browser. Your component should be displayed.
 
