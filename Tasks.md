@@ -219,7 +219,8 @@ export class TodosModule {}
 
 **Bonus**
 
-* Create methods `create` (that adds a todo) and `update` (that replaces a todo) and use it in `TodosComponent`.
+* Create method `create` (that adds a todo) and use it in `TodosComponent`.
+* Create method `update` (that replaces a todo) and use it in `TodosComponent`.
 
 ### Hints
 
