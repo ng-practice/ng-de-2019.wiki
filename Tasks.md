@@ -370,7 +370,7 @@ const routes: Routes = [
 * Create a `TodosRoutingModule` like you did with `AppRoutingModule` and import it in `TodosModule`
 * Configure route `{ path: 'todos/:query', component: TodosComponent }` in `TodosRoutingModule` 
 * Change AppRoutingModule routes to `[{ path: '', pathMatch: 'full', redirectTo: 'todos/all' }]`
-* Create a todos navigation component called `todos-link-navigation` as part of `TodosModule` (see hints for html content).
+* Create a todos navigation component called `todos-link-navigation` as part of `TodosModule` (see hints for html content): `ng generate component todos/todos-link-navigation`
 * Add the `<todos-link-navigation></todos-link-navigation>` to `todos.component.html`
 * Extend the `query()` method of `todos.service.ts` to accept an optional string parameter for filtering the results:
 ```ts
@@ -389,8 +389,6 @@ this.route.paramMap
 ```
 
 ### Hints
-
-`ng generate component todos/todos-link-navigation`
 
 ```html
 <!-- todos-link-navigation.component.html -->
