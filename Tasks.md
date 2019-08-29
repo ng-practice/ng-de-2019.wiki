@@ -217,6 +217,10 @@ export class TodosModule {}
 * Move the todo array from `TodosComponent` into your new service.
 * Create a method `getAllTodos` that returns the array and use it in `TodosComponent`.
 
+**Bonus**
+
+* Create methods `create` (that adds a todo) and `update` (that replaces a todo) and use it in `TodosComponent`.
+
 ### Hints
 
 `ng generate service todos/shared/todos`
