@@ -184,6 +184,7 @@ checkOrUncheckTodo(todoForUpdate) {
 - move all existing components used by the todos feature into the newly created `/todos` folder
 - move component declarations of those components from `AppModule` into `TodosModule`
 - move todo markup from `app.component.html` into `todos.component.html`
+- move todos array and methods from `app.component.ts` into `todos.component.ts`
 - export `TodosComponent` from `TodosModule`
 - import `TodosModule` in `AppModule`
 - use the new `TodosComponent` in `app.component.html`
