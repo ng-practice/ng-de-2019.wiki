@@ -273,7 +273,7 @@ query(): Observable<Todo[]> {
 
 // todos.component.ts
 ngOnInit(): void {
-  this.todosService.query().subscribe(todosFromApi => this.todos = todos);
+  this.todosService.query().subscribe(todosFromApi => this.todos = todosFromApi);
 }
 ```
 
