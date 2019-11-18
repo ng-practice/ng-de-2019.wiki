@@ -41,7 +41,7 @@
 - Replace the existing template with your component
   ```html
   <!-- app.component.html -->
-  <nde-todo-checker></nde-todo-checker>
+  <ws-todo-checker></ws-todo-checker>
   ```
 - Finally, have a look at your browser. Your component should be displayed.
 
@@ -74,8 +74,8 @@
 - Define an `@Output` called `toggle` and initialize it with an `EventEmitter`
 - Make `toggle` emit whenever the `change`-Event of the checkbox is fired
 - Open `app.component.ts`
-- Make the `AppCompoenent` pass a todo-Object (with `text` and `isDone`) to the `<nde-todo-checker>` using the property-binding
-- Handle the `toggle`-Event of `nde-todo-checker` by showing an `alert`-Window displaying the respective `todo` whenever the event is fired
+- Make the `AppCompoenent` pass a todo-Object (with `text` and `isDone`) to the `<ws-todo-checker>` using the property-binding
+- Handle the `toggle`-Event of `ws-todo-checker` by showing an `alert`-Window displaying the respective `todo` whenever the event is fired
 
 ### Hints
 
@@ -93,10 +93,10 @@ this.toggle.emit(/* ... */);
 
 ```html
 <!-- Property binding -->
-<nde-todo-checker [todo]="...">
+<ws-todo-checker [todo]="...">
 
 <!-- Event binding -->
-<nde-todo-checker (toggle)="notify($event)" >
+<ws-todo-checker (toggle)="notify($event)" >
 ```
 
 ## Multiply your components
@@ -109,11 +109,11 @@ this.toggle.emit(/* ... */);
 ### Hints
 
 ```html
-<nde-todo-checker
+<ws-todo-checker
   [todo]="todo"
   (toggle)="checkOrUncheckTodo"
   *ngFor="let todo of todos"
-><nde-todo-checker>
+><ws-todo-checker>
 ```
 
 ```typescript
@@ -175,7 +175,7 @@ checkOrUncheckTodo(todoForUpdate) {
 - Furthermore the property `isDone` should initially be set to `false`.
 - Open `app.component.html`
 - Handle the `create`-Event and add the provided `Todo` to the existing colleciton `todos`
-- Every time you enter a new todo the list of `<nde-todo-checker>` should automatically grow.
+- Every time you enter a new todo the list of `<ws-todo-checker>` should automatically grow.
 
 ## Extract a feature module
 
@@ -208,7 +208,7 @@ export class TodosModule {}
 
 ```html
 <!-- app.component.html -->
-<nde-todos></nde-todos>
+<ws-todos></ws-todos>
 ```
 
 ## Create your 1st service
@@ -354,7 +354,7 @@ sink.unsubscribe();
 * Import `AppRoutingModule` in AppModule
 * use `router-outlet` to show todos in `app.component.html`
 
-> 💡 If your todos are shown 2 times, try removing the direct view child (`nde-todos`).
+> 💡 If your todos are shown 2 times, try removing the direct view child (`ws-todos`).
 
 ### Hints
 
@@ -410,5 +410,3 @@ this.route.paramMap
 ## Lazy Loading
 
 Watch your trainers implement lazy loading :-)
-
-
